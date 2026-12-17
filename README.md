@@ -5,7 +5,7 @@ End-to-end revenue, payment reconciliation, and delivery SLA analysis on the [Ol
 [assets/excel_dashboard.png]
 
 ## 2018 Executive KPIs (Excel Power Pivot)
-- **Total Revenue:** R$ 8,643,697
+- **Total Revenue:** R$ 84,51,587.77
 - **On-Time Delivery Rate:** 92.3% (7.7% late deliveries)
 - **Average Review Score:** 4.09 / 5.00
 - **Average Freight-to-Price Ratio:** 16.7%
