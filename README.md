@@ -20,5 +20,5 @@ End-to-end revenue, payment reconciliation, and delivery SLA analysis on the [Ol
 - excel/ — Workbook & exported executive PDF
 - sql/ — MySQL scripts
 - powerbi/ — Power BI report
-- ssets/ — Dashboard screenshots
+- Assets/ — Dashboard screenshots
 - data_raw/ — Excluded via .gitignore (download from Kaggle link above)
