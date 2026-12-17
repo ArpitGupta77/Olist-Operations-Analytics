@@ -17,7 +17,7 @@ End-to-end revenue, payment reconciliation, and delivery SLA analysis on the [Ol
 - **Power BI (powerbi/):** Interactive 3-page report with DAX & Row-Level Security *(next phase)*
 
 ## Folder Structure
-- excel/ — Workbook & exported executive PDF
+- excel/ — Workbook
 - sql/ — MySQL scripts
 - powerbi/ — Power BI report
 - Assets/ — Dashboard screenshots
