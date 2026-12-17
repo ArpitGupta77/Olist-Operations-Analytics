@@ -1,0 +1,13 @@
+﻿# Ignore raw datasets (linked in README instead)
+data_raw/
+*.zip
+
+# Ignore Excel/Office temporary lock files
+~$*.xlsx
+~$*.xlsm
+~$*.pbix
+
+# Ignore OS & environment files
+.DS_Store
+Thumbs.db
+.env
