@@ -33,7 +33,8 @@ An end-to-end **Microsoft Excel (Power Query, Power Pivot, DAX)** and **MySQL** 
 
 ```text
 Olist-Operations-Analytics/
-├── Olist_Operations_Dashboard.xlsx        # Excel Power Query + Power Pivot workbook
+├── excel/
+│   └── Olist_Operations_Analytics.xlsx    # Excel Power Query + Power Pivot workbook
 ├── sql/
 │   ├── load_csvs_to_mysql.py              # Python -> MySQL automated ETL loader
 │   ├── 01_schema_and_indexes.sql          # Performance indexes on join keys
