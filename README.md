@@ -3,10 +3,10 @@
 An end-to-end **Microsoft Excel (Power Query, Power Pivot, DAX)** and **MySQL** analytics project auditing fulfillment SLAs, delivery-to-review impact, freight ratios, and payment integrity across the **Olist Brazilian E-Commerce** dataset.
 
 ## Executive Excel Dashboard (2018 Operational Slice)
-[assets/excel_dashboard.png]
+<img src="assets/excel_dashboard.png" width="100%">
 
 ## MySQL KPI & Window Function Output
-[assets/mysql_kpis.png]
+<img src="assets/mysql_kpis.png" width="100%">
 
 ## Key Business Findings
 - **2018 Revenue & Volume (Excel Power Pivot):** Analyzed **54,011 orders** and **61,416 line items** generating **R$ 8,643,697** in revenue.
